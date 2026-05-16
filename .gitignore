@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.local
+*.local
+*firebase-adminsdk*.json
+service-account*.json
+
+# Local databases and logs
+*.sqlite
+*.sqlite-*
+*.sqlite.bak*
+*.log
+npm-debug.log*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
